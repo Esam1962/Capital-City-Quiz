@@ -1,0 +1,8 @@
+{
+  "name": "Capital City Quiz",
+  "description": "An interactive geography quiz application powered by Gemini AI, featuring multi-level challenges and capital city discovery.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
